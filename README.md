@@ -1,5 +1,5 @@
 # ONLINE-RECRUITMENT-FRAUD-ORF-DETECTION-USING-DEEP-LEARNING-APPROACHES-
-Online Recruitment Fraud Detection Using Deep Learning and Machine Learning
+Online Recruitment Fraud Detection Using Deep Learning and Machine Learning Approaches
 
 This project focuses on detecting fraudulent job postings using deep learning and Machine Learning techniques. The objective is to identify and classify online job advertisements as real or fraudulent in order to protect job seekers from scams.
 
