@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <style>
+        body {
+            background-image: url("/static/bg.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.9);
+            width: 600px;
+            margin: 120px auto;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            color: #0b3d91;
+            margin-bottom: 20px;
+        }
+
+        .fake {
+            color: red;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .real {
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #0b3d91;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        a:hover {
+            background-color: #092c6a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Prediction Result</h2>
+        {% if status == 'Fake' %}
+            <p class="fake">{{ result }}</p>
+        {% else %}
+            <p class="real">{{ result }}</p>
+        {% endif %}
+        <a href="{{ url_for('Home') }}">← Back</a>
+    </div>
+</body>
+</html>
